@@ -5,4 +5,4 @@
 # Backend Routes
 ### Users:
   `GET /api/userId`
->* returns user profile
+* returns user profile
