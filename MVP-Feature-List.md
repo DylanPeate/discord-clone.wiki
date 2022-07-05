@@ -16,5 +16,18 @@ Discord, a social media website allows users to share messages across the web ei
   * All users can delete messages.
 
 ## 4. Channels
+  * Logged in users can create channels.
   * All users can see channels, and read messages inside of channels.
-  * 
+  * Logged in users can edit channels they created.
+  * Logged in users can delete channels they created.
+
+## 5. Servers
+  * Logged in users can create servers.
+  * All users can see/join servers they've been invited to.
+  * Logged in users can edit servers they created.
+  * Logged in users can delete servers they created.
+
+## 6. Friends
+  * Logged in users can send friend requests.
+  * Logged in users can view and accept incoming friend requests.
+  * Logged in users can remove users from their friends lists.
