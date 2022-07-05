@@ -17,3 +17,18 @@ Channel:
 Server:
 ![image](https://user-images.githubusercontent.com/96932019/177420883-491a2c9d-bee9-4dae-8a1d-ae86e01432e2.png)
 
+# Front End Routes
+## Splash Page
+* `GET /`
+
+## Profile Page
+* `GET /users/id`
+
+## Channel
+* `GET /channels/id`
+
+## Messages
+* `GET /messages/chatId`
+
+## Server
+* `GET /servers/id`
