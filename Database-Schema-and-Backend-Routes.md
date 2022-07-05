@@ -4,17 +4,17 @@
 
 # Backend Routes
 ### Users:
-  `GET /api/userId`
+`GET /api/userId`
 * Returns user profile
 
 ### Sessions:
-  `GET /api/auth/`
+`GET /api/auth/`
 * Returns info about logged-in user
-  `POST /api/auth/signup`
+`POST /api/auth/signup`
 * Signs a new user up
-  `POST /api/auth/login`
+`POST /api/auth/login`
 * Logs in a user
-  `DELETE /api/auth/
+`DELETE /api/auth/
 
 ### Channels:
   `GET /api/channelId`
