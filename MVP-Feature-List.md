@@ -5,12 +5,16 @@ Discord, a social media website allows users to share messages across the web ei
   * Users can sign up, log in and log out.
   * Users can use a demo login to try the site.
   * Users can't use certain features without logging in.
-  * Logged in users can edit their profile pages
+  * Logged in users can edit their profile pages,
 
 ## 2. Hosting on Heroku
 
 ## 3. Messages
-  * All in users can send messages
-  * All in users can receive messages
-  * All in users can edit messages
-  * All in users can delete messages.
+  * All users can send messages.
+  * All users can receive messages.
+  * All users can edit messages.
+  * All users can delete messages.
+
+## 4. Channels
+  * All users can see channels, and read messages inside of channels.
+  * 
