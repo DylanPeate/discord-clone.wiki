@@ -1,5 +1,5 @@
 # Database Schema
-![image](https://user-images.githubusercontent.com/96932019/177416566-c4f472ca-153b-4bc1-8fa2-7d60e628a921.png)
+![image](https://user-images.githubusercontent.com/96932019/177425737-9ecbe854-d445-45b6-b335-3d7850d9a582.png)
 > [Link to DB diagram](https://drawsql.app/busy-bee-s/diagrams/discord-clone#)
 ***
 # Backend Routes
