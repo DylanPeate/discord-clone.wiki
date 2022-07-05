@@ -5,15 +5,15 @@
 # Backend Routes
 ### Users:
 `GET /api/userId`
-* Returns user profile
+>* Returns user profile
 
 ### Sessions:
 `GET /api/auth/`
-* Returns info about logged-in user
+>* Returns info about logged-in user
 `POST /api/auth/signup`
-* Signs a new user up
+>* Signs a new user up
 `POST /api/auth/login`
-* Logs in a user
+>* Logs in a user
 `DELETE /api/auth/
 
 ### Channels:
